@@ -11,7 +11,7 @@ The Perse library SDK:
 This SDK provides a Camera Component and abstracts the communication with the Perse's API endpoints and also convert the response from json to a pre-defined [responses](https://github.com/cyberlabsai/perse-sdk-lite-android/wiki/4.-API#responses).
 
 > #### Just need the API and not the camera integration?
-> See the Perse [SDK Lite Android](https://github.com/cyberlabsai/perse-sdk-lite-android) version.
+> See the [Perse SDK Lite Android](https://github.com/cyberlabsai/perse-sdk-lite-android) version.
 
 > #### Want to test the endpoints?
 > You can test our endpoints using this [Swagger UI Playground](https://api.getperse.com/swagger/).
